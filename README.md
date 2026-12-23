@@ -60,3 +60,4 @@ The AI features need **App Check**. In development, use the debug provider and r
 1. No code without a spec. Your own idea? Use prompt 02 first.
 2. The agent proposes, you approve. You are responsible for every line you push.
 3. `flutter analyze` clean and `flutter test` green before every PR.
+"# Flutter Firebase Auth" 
