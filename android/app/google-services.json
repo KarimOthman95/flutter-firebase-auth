@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "732582294368",
+    "project_id": "study-buddy-project-8276e",
+    "storage_bucket": "study-buddy-project-8276e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:732582294368:android:55ad91c50b22e20573e405",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALZWLz1sKfvxs2mX6-8TYjnysqnjLtBX8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
